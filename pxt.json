@@ -1,0 +1,28 @@
+{
+    "name": "CollectorsQuest",
+    "description": "Get ready for a fast-paced, reflex-testing adventure! Inspired by classic endless runners, this 2D dash challenges you to survive a dangerous obstacle course while racking up the highest score possible. Keep your eyes peeled and your fingers ready—you will need perfectly timed jumps, gravity-defying hovers, and quick ducks to avoid roaring fires, electric fences, sharp spikes, and heavy overhead pipes. Grab the gold coins along the way, but remember: one wrong move, and it is Game Over!\n\nHow to Play\nYour character runs forward automatically. It is your job to keep them safe using just two buttons!\n\nThe Controls & Obstacles:\n\nSmall Fire (Quick Jump): * Tap UP to do a quick hop over the flames.\nWired Fence (Hover Jump): * Press and HOLD UP to fight gravity and float in the air until the long fence safely passes underneath you.\nSmall Spike (Quick Duck): * Tap DOWN to quickly shrink down and dodge the sharp spike before popping back up.\nOverhead Pipe (Hold Duck): * Press and HOLD DOWN to stay crouched low. Do not let go until the massive pipe structure has completely passed over your head!\n\nScoring:\nRun into the Yellow Coins to collect them and increase your score. Try to beat your personal best!",
+    "dependencies": {
+        "device": "*"
+    },
+    "files": [
+        "main.blocks",
+        "main.ts",
+        "README.md",
+        "assets.json",
+        "tilemap.g.jres",
+        "tilemap.g.ts",
+        "images.g.jres",
+        "images.g.ts"
+    ],
+    "testFiles": [
+        "test.ts"
+    ],
+    "targetVersions": {
+        "target": "4.0.14",
+        "targetId": "arcade"
+    },
+    "supportedTargets": [
+        "arcade"
+    ],
+    "preferredEditor": "blocksprj"
+}
